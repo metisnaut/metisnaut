@@ -1,9 +1,9 @@
 ![metisnaut](./banner.jpg)
 
-Independent tools and projects by metisnaut.
+I use metisnaut as a signature for my independent projects.
 
-**Currently building** a geopolitical analysis engine. A question behind the projects is how to connect a political event to a plausible economic consequence, and what evidence would support that connection.
+Right now I’m setting up the tools and workflows I’ll use to build, test, and document them.
 
-The name *metisnaut* combines *mêtis*, practical cunning, with the idea of a navigator.
+The name combines mêtis, practical intelligence, with the idea of a navigator.
 
 [Website](https://metisnaut.github.io/) · [X](https://x.com/metisnaut)

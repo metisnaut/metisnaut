@@ -6,5 +6,4 @@ Independent tools and projects by metisnaut.
 
 The name *metisnaut* combines *mêtis*, practical cunning, with the idea of a navigator.
 
-[Website](https://metisnaut.github.io)
-[Find me on X](https://x.com/metisnaut)
+[Website](https://metisnaut.github.io/) · [X](https://x.com/metisnaut)
